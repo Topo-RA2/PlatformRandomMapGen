@@ -12,7 +12,7 @@
 ## OpenSSL
 
 - 用途：解密兼容的 Westwood MIX header
-- 版本：3.5.5
+- 版本：3.5.10
 - 许可证：Apache License 2.0
 - 项目：https://www.openssl.org/
 

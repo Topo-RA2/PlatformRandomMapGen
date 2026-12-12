@@ -27,7 +27,7 @@
 - CMake 3.24 或更高版本
 - 支持 C++20 的编译器
 - nlohmann_json 3.12.0（由 FetchContent 获取）
-- PlatformDevKit 统一锁定的 OpenSSL 3.5.5 Crypto
+- PlatformDevKit 统一锁定的 OpenSSL 3.5.10 Crypto
 - PlatformDevKit 源码检出，默认位于 `../PlatformDevKit`，也可设置 `PLATFORM_DEVKIT_SOURCE_DIR`
 - Windows x64：MSVC 开发者终端、Ninja、Perl、NASM 与 NMake；Linux 预设需要 Ninja
 
@@ -41,7 +41,7 @@ Windows：
 cmake --preset windows-msvc-x64
 cmake --build --preset windows-msvc-x64
 # 自动 shared OpenSSL 的运行库目录；显式开发包则使用其对应 bin 目录。
-$env:PATH = "$PWD/build/cmake/windows-msvc-x64/_platform_deps/openssl-3.5.5/install/bin;$env:PATH"
+$env:PATH = "$PWD/build/cmake/windows-msvc-x64/_platform_deps/openssl-3.5.10/install/bin;$env:PATH"
 ./build/cmake/windows-msvc-x64/rmg.exe --version
 ```
 
@@ -173,7 +173,7 @@ const rmg::NativeGenerationResult result =
 pwsh -NoProfile -File ./scripts/verify-native-only-tree.ps1
 cmake --preset windows-msvc-x64-tests
 cmake --build --preset windows-msvc-x64-tests
-$env:PATH = "$PWD/build/cmake/windows-msvc-x64-tests/_platform_deps/openssl-3.5.5/install/bin;$env:PATH"
+$env:PATH = "$PWD/build/cmake/windows-msvc-x64-tests/_platform_deps/openssl-3.5.10/install/bin;$env:PATH"
 ctest --preset windows-msvc-x64-tests
 ```
 
